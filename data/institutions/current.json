@@ -2,7 +2,7 @@
   "source": {
     "site": "정부조직관리정보시스템",
     "page_url": "https://org.go.kr/cop/bbs/getInstiChartList.do",
-    "fetched_at": "2026-07-05T06:37:09+00:00",
+    "fetched_at": "2026-11-22T20:55:34+00:00",
     "pages": [
       {
         "page": 1,
@@ -37,12 +37,12 @@
       {
         "page": 7,
         "url": "https://org.go.kr/cop/bbs/getInstiChartList.do?pageIndex=7",
-        "records": 3
+        "records": 4
       }
     ],
-    "total_count_reported": 63
+    "total_count_reported": 64
   },
-  "count": 63,
+  "count": 64,
   "organizations": [
     {
       "name": "선거관리위원회",
@@ -357,12 +357,60 @@
       ]
     },
     {
+      "name": "중대범죄수사청",
+      "category": "중앙행정기관",
+      "code_num": "중앙행정기관",
+      "org_code": "1515000",
+      "chart_id": "21",
+      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1515000&chartId=21",
+      "installation_basis": [
+        {
+          "label": "설치근거",
+          "url": "https://www.law.go.kr/법령/정부조직법/제37조",
+          "law_name": "정부조직법",
+          "article": "제37조"
+        }
+      ],
+      "related_laws": [
+        {
+          "label": "관련법령",
+          "url": "https://www.law.go.kr/법령/중대범죄수사청과그소속기관직제시행규칙",
+          "law_name": "중대범죄수사청과그소속기관직제시행규칙",
+          "article": ""
+        }
+      ]
+    },
+    {
+      "name": "공소청",
+      "category": "중앙행정기관",
+      "code_num": "중앙행정기관",
+      "org_code": "1282000",
+      "chart_id": "22",
+      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1282000&chartId=22",
+      "installation_basis": [
+        {
+          "label": "설치근거",
+          "url": "https://www.law.go.kr/법령/정부조직법/제35조",
+          "law_name": "정부조직법",
+          "article": "제35조"
+        }
+      ],
+      "related_laws": [
+        {
+          "label": "관련법령",
+          "url": "https://www.law.go.kr/법령/공소청과그소속기관직제",
+          "law_name": "공소청과그소속기관직제",
+          "article": ""
+        }
+      ]
+    },
+    {
       "name": "해양경찰청",
       "category": "중앙행정기관",
       "code_num": "중앙행정기관",
       "org_code": "1532000",
-      "chart_id": "21",
-      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1532000&chartId=21",
+      "chart_id": "23",
+      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1532000&chartId=23",
       "installation_basis": [
         {
           "label": "설치근거",
@@ -385,8 +433,8 @@
       "category": "중앙행정기관",
       "code_num": "중앙행정기관",
       "org_code": "1730000",
-      "chart_id": "22",
-      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1730000&chartId=22",
+      "chart_id": "24",
+      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1730000&chartId=24",
       "installation_basis": [
         {
           "label": "설치근거",
@@ -409,8 +457,8 @@
       "category": "중앙행정기관",
       "code_num": "중앙행정기관",
       "org_code": "1670000",
-      "chart_id": "23",
-      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1670000&chartId=23",
+      "chart_id": "25",
+      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1670000&chartId=25",
       "installation_basis": [
         {
           "label": "설치근거",
@@ -433,8 +481,8 @@
       "category": "중앙행정기관",
       "code_num": "중앙행정기관",
       "org_code": "1360000",
-      "chart_id": "24",
-      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1360000&chartId=24",
+      "chart_id": "26",
+      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1360000&chartId=26",
       "installation_basis": [
         {
           "label": "설치근거",
@@ -457,8 +505,8 @@
       "category": "중앙행정기관",
       "code_num": "중앙행정기관",
       "org_code": "1790387",
-      "chart_id": "25",
-      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1790387&chartId=25",
+      "chart_id": "27",
+      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1790387&chartId=27",
       "installation_basis": [
         {
           "label": "설치근거",
@@ -481,8 +529,8 @@
       "category": "중앙행정기관",
       "code_num": "중앙행정기관",
       "org_code": "1431000",
-      "chart_id": "26",
-      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1431000&chartId=26",
+      "chart_id": "28",
+      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1431000&chartId=28",
       "installation_basis": [
         {
           "label": "설치근거",
@@ -505,8 +553,8 @@
       "category": "중앙행정기관",
       "code_num": "중앙행정기관",
       "org_code": "1400000",
-      "chart_id": "27",
-      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1400000&chartId=27",
+      "chart_id": "29",
+      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1400000&chartId=29",
       "installation_basis": [
         {
           "label": "설치근거",
@@ -520,54 +568,6 @@
           "label": "관련법령",
           "url": "http://www.law.go.kr/법령/산림청과그소속기관직제시행규칙",
           "law_name": "산림청과그소속기관직제시행규칙",
-          "article": ""
-        }
-      ]
-    },
-    {
-      "name": "농촌진흥청",
-      "category": "중앙행정기관",
-      "code_num": "중앙행정기관",
-      "org_code": "1390000",
-      "chart_id": "28",
-      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1390000&chartId=28",
-      "installation_basis": [
-        {
-          "label": "설치근거",
-          "url": "https://www.law.go.kr/법령/정부조직법/제40조",
-          "law_name": "정부조직법",
-          "article": "제40조"
-        }
-      ],
-      "related_laws": [
-        {
-          "label": "관련법령",
-          "url": "http://www.law.go.kr/법령/농촌진흥청과그소속기관직제시행규칙",
-          "law_name": "농촌진흥청과그소속기관직제시행규칙",
-          "article": ""
-        }
-      ]
-    },
-    {
-      "name": "국가유산청",
-      "category": "중앙행정기관",
-      "code_num": "중앙행정기관",
-      "org_code": "1833100",
-      "chart_id": "29",
-      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1833100&chartId=29",
-      "installation_basis": [
-        {
-          "label": "설치근거",
-          "url": "https://www.law.go.kr/법령/정부조직법/제39조",
-          "law_name": "정부조직법",
-          "article": "제39조"
-        }
-      ],
-      "related_laws": [
-        {
-          "label": "관련법령",
-          "url": "https://www.law.go.kr/법령/국가유산청과그소속기관직제시행규칙",
-          "law_name": "국가유산청과그소속기관직제시행규칙",
           "article": ""
         }
       ]
@@ -597,12 +597,60 @@
       ]
     },
     {
+      "name": "농촌진흥청",
+      "category": "중앙행정기관",
+      "code_num": "중앙행정기관",
+      "org_code": "1390000",
+      "chart_id": "30",
+      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1390000&chartId=30",
+      "installation_basis": [
+        {
+          "label": "설치근거",
+          "url": "https://www.law.go.kr/법령/정부조직법/제40조",
+          "law_name": "정부조직법",
+          "article": "제40조"
+        }
+      ],
+      "related_laws": [
+        {
+          "label": "관련법령",
+          "url": "http://www.law.go.kr/법령/농촌진흥청과그소속기관직제시행규칙",
+          "law_name": "농촌진흥청과그소속기관직제시행규칙",
+          "article": ""
+        }
+      ]
+    },
+    {
+      "name": "국가유산청",
+      "category": "중앙행정기관",
+      "code_num": "중앙행정기관",
+      "org_code": "1833100",
+      "chart_id": "31",
+      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1833100&chartId=31",
+      "installation_basis": [
+        {
+          "label": "설치근거",
+          "url": "https://www.law.go.kr/법령/정부조직법/제39조",
+          "law_name": "정부조직법",
+          "article": "제39조"
+        }
+      ],
+      "related_laws": [
+        {
+          "label": "관련법령",
+          "url": "https://www.law.go.kr/법령/국가유산청과그소속기관직제시행규칙",
+          "law_name": "국가유산청과그소속기관직제시행규칙",
+          "article": ""
+        }
+      ]
+    },
+    {
       "name": "소방청",
       "category": "중앙행정기관",
       "code_num": "중앙행정기관",
       "org_code": "1661000",
-      "chart_id": "30",
-      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1661000&chartId=30",
+      "chart_id": "32",
+      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1661000&chartId=32",
       "installation_basis": [
         {
           "label": "설치근거",
@@ -625,8 +673,8 @@
       "category": "중앙행정기관",
       "code_num": "중앙행정기관",
       "org_code": "1320000",
-      "chart_id": "31",
-      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1320000&chartId=31",
+      "chart_id": "33",
+      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1320000&chartId=33",
       "installation_basis": [
         {
           "label": "설치근거",
@@ -649,8 +697,8 @@
       "category": "중앙행정기관",
       "code_num": "중앙행정기관",
       "org_code": "1690000",
-      "chart_id": "32",
-      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1690000&chartId=32",
+      "chart_id": "34",
+      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1690000&chartId=34",
       "installation_basis": [
         {
           "label": "설치근거",
@@ -673,8 +721,8 @@
       "category": "중앙행정기관",
       "code_num": "중앙행정기관",
       "org_code": "1300000",
-      "chart_id": "33",
-      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1300000&chartId=33",
+      "chart_id": "35",
+      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1300000&chartId=35",
       "installation_basis": [
         {
           "label": "설치근거",
@@ -693,36 +741,12 @@
       ]
     },
     {
-      "name": "대검찰청",
-      "category": "중앙행정기관",
-      "code_num": "중앙행정기관",
-      "org_code": "1280000",
-      "chart_id": "34",
-      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1280000&chartId=34",
-      "installation_basis": [
-        {
-          "label": "설치근거",
-          "url": "https://www.law.go.kr/법령/정부조직법/제35조",
-          "law_name": "정부조직법",
-          "article": "제35조"
-        }
-      ],
-      "related_laws": [
-        {
-          "label": "관련법령",
-          "url": "http://www.law.go.kr/법령/검찰청사무기구에관한규정",
-          "law_name": "검찰청사무기구에관한규정",
-          "article": ""
-        }
-      ]
-    },
-    {
       "name": "재외동포청",
       "category": "중앙행정기관",
       "code_num": "중앙행정기관",
       "org_code": "1832000",
-      "chart_id": "35",
-      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1832000&chartId=35",
+      "chart_id": "36",
+      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1832000&chartId=36",
       "installation_basis": [
         {
           "label": "설치근거",
@@ -745,8 +769,8 @@
       "category": "중앙행정기관",
       "code_num": "중앙행정기관",
       "org_code": "1834100",
-      "chart_id": "36",
-      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1834100&chartId=36",
+      "chart_id": "37",
+      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1834100&chartId=37",
       "installation_basis": [
         {
           "label": "설치근거",
@@ -769,8 +793,8 @@
       "category": "중앙행정기관",
       "code_num": "중앙행정기관",
       "org_code": "1241000",
-      "chart_id": "37",
-      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1241000&chartId=37",
+      "chart_id": "38",
+      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1241000&chartId=38",
       "installation_basis": [
         {
           "label": "설치근거",
@@ -793,8 +817,8 @@
       "category": "중앙행정기관",
       "code_num": "중앙행정기관",
       "org_code": "1230000",
-      "chart_id": "38",
-      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1230000&chartId=38",
+      "chart_id": "39",
+      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1230000&chartId=39",
       "installation_basis": [
         {
           "label": "설치근거",
@@ -808,30 +832,6 @@
           "label": "관련법령",
           "url": "https://www.law.go.kr/법령/조달청과그소속기관직제시행규칙",
           "law_name": "조달청과그소속기관직제시행규칙",
-          "article": ""
-        }
-      ]
-    },
-    {
-      "name": "관세청",
-      "category": "중앙행정기관",
-      "code_num": "중앙행정기관",
-      "org_code": "1220000",
-      "chart_id": "39",
-      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1220000&chartId=39",
-      "installation_basis": [
-        {
-          "label": "설치근거",
-          "url": "https://www.law.go.kr/법령/정부조직법/제30조",
-          "law_name": "정부조직법",
-          "article": "제30조"
-        }
-      ],
-      "related_laws": [
-        {
-          "label": "관련법령",
-          "url": "http://www.law.go.kr/법령/관세청과그소속기관직제시행규칙",
-          "law_name": "관세청과그소속기관직제시행규칙",
           "article": ""
         }
       ]
@@ -861,12 +861,36 @@
       ]
     },
     {
+      "name": "관세청",
+      "category": "중앙행정기관",
+      "code_num": "중앙행정기관",
+      "org_code": "1220000",
+      "chart_id": "40",
+      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1220000&chartId=40",
+      "installation_basis": [
+        {
+          "label": "설치근거",
+          "url": "https://www.law.go.kr/법령/정부조직법/제30조",
+          "law_name": "정부조직법",
+          "article": "제30조"
+        }
+      ],
+      "related_laws": [
+        {
+          "label": "관련법령",
+          "url": "http://www.law.go.kr/법령/관세청과그소속기관직제시행규칙",
+          "law_name": "관세청과그소속기관직제시행규칙",
+          "article": ""
+        }
+      ]
+    },
+    {
       "name": "국세청",
       "category": "중앙행정기관",
       "code_num": "중앙행정기관",
       "org_code": "1210000",
-      "chart_id": "40",
-      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1210000&chartId=40",
+      "chart_id": "41",
+      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1210000&chartId=41",
       "installation_basis": [
         {
           "label": "설치근거",
@@ -889,8 +913,8 @@
       "category": "중앙행정기관",
       "code_num": "중앙행정기관",
       "org_code": "1471000",
-      "chart_id": "41",
-      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1471000&chartId=41",
+      "chart_id": "42",
+      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1471000&chartId=42",
       "installation_basis": [
         {
           "label": "설치근거",
@@ -913,8 +937,8 @@
       "category": "중앙행정기관",
       "code_num": "중앙행정기관",
       "org_code": "1170000",
-      "chart_id": "42",
-      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1170000&chartId=42",
+      "chart_id": "43",
+      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1170000&chartId=43",
       "installation_basis": [
         {
           "label": "설치근거",
@@ -937,8 +961,8 @@
       "category": "중앙행정기관",
       "code_num": "중앙행정기관",
       "org_code": "1760000",
-      "chart_id": "43",
-      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1760000&chartId=43",
+      "chart_id": "44",
+      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1760000&chartId=44",
       "installation_basis": [
         {
           "label": "설치근거",
@@ -961,8 +985,8 @@
       "category": "중앙행정기관",
       "code_num": "중앙행정기관",
       "org_code": "1421000",
-      "chart_id": "44",
-      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1421000&chartId=44",
+      "chart_id": "45",
+      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1421000&chartId=45",
       "installation_basis": [
         {
           "label": "설치근거",
@@ -985,8 +1009,8 @@
       "category": "중앙행정기관",
       "code_num": "중앙행정기관",
       "org_code": "1192000",
-      "chart_id": "45",
-      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1192000&chartId=45",
+      "chart_id": "46",
+      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1192000&chartId=46",
       "installation_basis": [
         {
           "label": "설치근거",
@@ -1009,8 +1033,8 @@
       "category": "중앙행정기관",
       "code_num": "중앙행정기관",
       "org_code": "1613000",
-      "chart_id": "46",
-      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1613000&chartId=46",
+      "chart_id": "47",
+      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1613000&chartId=47",
       "installation_basis": [
         {
           "label": "설치근거",
@@ -1033,8 +1057,8 @@
       "category": "중앙행정기관",
       "code_num": "중앙행정기관",
       "org_code": "1384000",
-      "chart_id": "47",
-      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1384000&chartId=47",
+      "chart_id": "48",
+      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1384000&chartId=48",
       "installation_basis": [
         {
           "label": "설치근거",
@@ -1057,8 +1081,8 @@
       "category": "중앙행정기관",
       "code_num": "중앙행정기관",
       "org_code": "1492000",
-      "chart_id": "48",
-      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1492000&chartId=48",
+      "chart_id": "49",
+      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1492000&chartId=49",
       "installation_basis": [
         {
           "label": "설치근거",
@@ -1072,30 +1096,6 @@
           "label": "관련법령",
           "url": "http://www.law.go.kr/법령/고용노동부와그소속기관직제시행규칙",
           "law_name": "고용노동부와그소속기관직제시행규칙",
-          "article": ""
-        }
-      ]
-    },
-    {
-      "name": "기후에너지환경부",
-      "category": "중앙행정기관",
-      "code_num": "중앙행정기관",
-      "org_code": "1482000",
-      "chart_id": "49",
-      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1482000&chartId=49",
-      "installation_basis": [
-        {
-          "label": "설치근거",
-          "url": "https://www.law.go.kr/법령/정부조직법/제29조",
-          "law_name": "정부조직법",
-          "article": "제29조"
-        }
-      ],
-      "related_laws": [
-        {
-          "label": "관련법령",
-          "url": "https://www.law.go.kr/법령/기후에너지환경부와그소속기관직제시행규칙",
-          "law_name": "기후에너지환경부와그소속기관직제시행규칙",
           "article": ""
         }
       ]
@@ -1125,12 +1125,36 @@
       ]
     },
     {
+      "name": "기후에너지환경부",
+      "category": "중앙행정기관",
+      "code_num": "중앙행정기관",
+      "org_code": "1482000",
+      "chart_id": "50",
+      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1482000&chartId=50",
+      "installation_basis": [
+        {
+          "label": "설치근거",
+          "url": "https://www.law.go.kr/법령/정부조직법/제29조",
+          "law_name": "정부조직법",
+          "article": "제29조"
+        }
+      ],
+      "related_laws": [
+        {
+          "label": "관련법령",
+          "url": "https://www.law.go.kr/법령/기후에너지환경부와그소속기관직제시행규칙",
+          "law_name": "기후에너지환경부와그소속기관직제시행규칙",
+          "article": ""
+        }
+      ]
+    },
+    {
       "name": "보건복지부",
       "category": "중앙행정기관",
       "code_num": "중앙행정기관",
       "org_code": "1352000",
-      "chart_id": "50",
-      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1352000&chartId=50",
+      "chart_id": "51",
+      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1352000&chartId=51",
       "installation_basis": [
         {
           "label": "설치근거",
@@ -1153,8 +1177,8 @@
       "category": "중앙행정기관",
       "code_num": "중앙행정기관",
       "org_code": "1451000",
-      "chart_id": "51",
-      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1451000&chartId=51",
+      "chart_id": "52",
+      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1451000&chartId=52",
       "installation_basis": [
         {
           "label": "설치근거",
@@ -1177,8 +1201,8 @@
       "category": "중앙행정기관",
       "code_num": "중앙행정기관",
       "org_code": "1543000",
-      "chart_id": "52",
-      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1543000&chartId=52",
+      "chart_id": "53",
+      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1543000&chartId=53",
       "installation_basis": [
         {
           "label": "설치근거",
@@ -1201,8 +1225,8 @@
       "category": "중앙행정기관",
       "code_num": "중앙행정기관",
       "org_code": "1371000",
-      "chart_id": "53",
-      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1371000&chartId=53",
+      "chart_id": "54",
+      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1371000&chartId=54",
       "installation_basis": [
         {
           "label": "설치근거",
@@ -1225,8 +1249,8 @@
       "category": "중앙행정기관",
       "code_num": "중앙행정기관",
       "org_code": "1830000",
-      "chart_id": "54",
-      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1830000&chartId=54",
+      "chart_id": "55",
+      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1830000&chartId=55",
       "installation_basis": [
         {
           "label": "설치근거",
@@ -1249,8 +1273,8 @@
       "category": "중앙행정기관",
       "code_num": "중앙행정기관",
       "org_code": "1741000",
-      "chart_id": "55",
-      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1741000&chartId=55",
+      "chart_id": "56",
+      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1741000&chartId=56",
       "installation_basis": [
         {
           "label": "설치근거",
@@ -1273,8 +1297,8 @@
       "category": "중앙행정기관",
       "code_num": "중앙행정기관",
       "org_code": "1290000",
-      "chart_id": "56",
-      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1290000&chartId=56",
+      "chart_id": "57",
+      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1290000&chartId=57",
       "installation_basis": [
         {
           "label": "설치근거",
@@ -1297,8 +1321,8 @@
       "category": "중앙행정기관",
       "code_num": "중앙행정기관",
       "org_code": "1270000",
-      "chart_id": "57",
-      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1270000&chartId=57",
+      "chart_id": "58",
+      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1270000&chartId=58",
       "installation_basis": [
         {
           "label": "설치근거",
@@ -1321,8 +1345,8 @@
       "category": "중앙행정기관",
       "code_num": "중앙행정기관",
       "org_code": "1250000",
-      "chart_id": "58",
-      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1250000&chartId=58",
+      "chart_id": "59",
+      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1250000&chartId=59",
       "installation_basis": [
         {
           "label": "설치근거",
@@ -1336,30 +1360,6 @@
           "label": "관련법령",
           "url": "http://www.law.go.kr/법령/통일부와그소속기관직제시행규칙",
           "law_name": "통일부와그소속기관직제시행규칙",
-          "article": ""
-        }
-      ]
-    },
-    {
-      "name": "외교부",
-      "category": "중앙행정기관",
-      "code_num": "중앙행정기관",
-      "org_code": "1262000",
-      "chart_id": "59",
-      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1262000&chartId=59",
-      "installation_basis": [
-        {
-          "label": "설치근거",
-          "url": "https://www.law.go.kr/법령/정부조직법/제29조",
-          "law_name": "정부조직법",
-          "article": "제29조"
-        }
-      ],
-      "related_laws": [
-        {
-          "label": "관련법령",
-          "url": "http://www.law.go.kr/법령/외교부와그소속기관직제시행규칙",
-          "law_name": "외교부와그소속기관직제시행규칙",
           "article": ""
         }
       ]
@@ -1389,12 +1389,36 @@
       ]
     },
     {
+      "name": "외교부",
+      "category": "중앙행정기관",
+      "code_num": "중앙행정기관",
+      "org_code": "1262000",
+      "chart_id": "60",
+      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1262000&chartId=60",
+      "installation_basis": [
+        {
+          "label": "설치근거",
+          "url": "https://www.law.go.kr/법령/정부조직법/제29조",
+          "law_name": "정부조직법",
+          "article": "제29조"
+        }
+      ],
+      "related_laws": [
+        {
+          "label": "관련법령",
+          "url": "http://www.law.go.kr/법령/외교부와그소속기관직제시행규칙",
+          "law_name": "외교부와그소속기관직제시행규칙",
+          "article": ""
+        }
+      ]
+    },
+    {
       "name": "과학기술정보통신부",
       "category": "중앙행정기관",
       "code_num": "중앙행정기관",
       "org_code": "1721000",
-      "chart_id": "60",
-      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1721000&chartId=60",
+      "chart_id": "61",
+      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1721000&chartId=61",
       "installation_basis": [
         {
           "label": "설치근거",
@@ -1417,8 +1441,8 @@
       "category": "중앙행정기관",
       "code_num": "중앙행정기관",
       "org_code": "1342000",
-      "chart_id": "61",
-      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1342000&chartId=61",
+      "chart_id": "62",
+      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1342000&chartId=62",
       "installation_basis": [
         {
           "label": "설치근거",
@@ -1441,8 +1465,8 @@
       "category": "중앙행정기관",
       "code_num": "중앙행정기관",
       "org_code": "1050050",
-      "chart_id": "62",
-      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1050050&chartId=62",
+      "chart_id": "63",
+      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1050050&chartId=63",
       "installation_basis": [
         {
           "label": "설치근거",
@@ -1465,14 +1489,14 @@
       "category": "중앙행정기관",
       "code_num": "중앙행정기관",
       "org_code": "1053000",
-      "chart_id": "63",
-      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1053000&chartId=63",
+      "chart_id": "64",
+      "detail_url": "https://org.go.kr/cop/bbs/getInstiChartDetail.do?codeNum=%EC%A4%91%EC%95%99%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80&orgCode=1053000&chartId=64",
       "installation_basis": [
         {
           "label": "설치근거",
-          "url": "https://www.law.go.kr/법령/정부조직법/제30조",
+          "url": "https://www.law.go.kr/법령/정부조직법/제29조",
           "law_name": "정부조직법",
-          "article": "제30조"
+          "article": "제29조"
         }
       ],
       "related_laws": [
@@ -1518,16 +1542,16 @@
       "installation_basis": [
         {
           "label": "설치근거",
-          "url": "https://www.law.go.kr/행정규칙/고위공직자범죄수사처직제/",
-          "law_name": "",
+          "url": "https://www.law.go.kr/법령/고위공직자범죄수사처설치및운영에관한법률",
+          "law_name": "고위공직자범죄수사처설치및운영에관한법률",
           "article": ""
         }
       ],
       "related_laws": [
         {
           "label": "관련법령",
-          "url": "https://www.law.go.kr/법령/고위공직자범죄수사처설치및운영에관한법률",
-          "law_name": "고위공직자범죄수사처설치및운영에관한법률",
+          "url": "https://www.law.go.kr/행정규칙/고위공직자범죄수사처직제",
+          "law_name": "",
           "article": ""
         }
       ]
